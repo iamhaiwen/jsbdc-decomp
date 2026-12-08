@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="EbbinghausWord.Controls.PaidAdControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:toolkit="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone.Controls.Toolkit"
+             mc:Ignorable="d"
+    FontFamily="{StaticResource PhoneFontFamilyNormal}"
+    FontSize="{StaticResource PhoneFontSizeNormal}"
+    Foreground="{StaticResource PhoneForegroundBrush}"
+             toolkit:TiltEffect.IsTiltEnabled="True"
+    d:DesignHeight="480" d:DesignWidth="480">
+
+    <Grid x:Name="LayoutRoot">
+        <Button Style="{StaticResource PhoneButtonBase}" Click="Button_Click">
+            <TextBlock FontStyle="Italic" Text="更多例句，请下载 极速背单词完全版" 
+                       Style="{StaticResource PhoneTextTitle3Style}"
+                   TextAlignment="Center" TextDecorations="Underline"/>
+        </Button>
+    </Grid>
+</UserControl>

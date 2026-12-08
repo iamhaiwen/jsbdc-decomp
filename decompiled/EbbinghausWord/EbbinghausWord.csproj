@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>EbbinghausWord</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>sl4</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="controls\paidadcontrol.xaml" />
+    <None Remove="pages\reviewwordpage.xaml" />
+    <None Remove="pages\scorepage.xaml" />
+    <None Remove="pages\loadingpage.xaml" />
+    <None Remove="controls\loadingcontrol.xaml" />
+    <None Remove="pages\selectbookpage.xaml" />
+    <None Remove="pages\voicepage.xaml" />
+    <None Remove="controls\wordlistcontrol.xaml" />
+    <None Remove="pages\about.xaml" />
+    <None Remove="pages\studyachievementpage.xaml" />
+    <None Remove="pages\option.xaml" />
+    <None Remove="app.xaml" />
+    <EmbeddedResource Include="controls\paidadcontrol.xaml" LogicalName="controls/paidadcontrol.xaml" />
+    <EmbeddedResource Include="pages\reviewwordpage.xaml" LogicalName="pages/reviewwordpage.xaml" />
+    <EmbeddedResource Include="pages\scorepage.xaml" LogicalName="pages/scorepage.xaml" />
+    <EmbeddedResource Include="pages\loadingpage.xaml" LogicalName="pages/loadingpage.xaml" />
+    <EmbeddedResource Include="controls\loadingcontrol.xaml" LogicalName="controls/loadingcontrol.xaml" />
+    <EmbeddedResource Include="pages\selectbookpage.xaml" LogicalName="pages/selectbookpage.xaml" />
+    <EmbeddedResource Include="pages\voicepage.xaml" LogicalName="pages/voicepage.xaml" />
+    <EmbeddedResource Include="controls\wordlistcontrol.xaml" LogicalName="controls/wordlistcontrol.xaml" />
+    <EmbeddedResource Include="pages\about.xaml" LogicalName="pages/about.xaml" />
+    <EmbeddedResource Include="pages\studyachievementpage.xaml" LogicalName="pages/studyachievementpage.xaml" />
+    <EmbeddedResource Include="pages\option.xaml" LogicalName="pages/option.xaml" />
+    <EmbeddedResource Include="app.xaml" LogicalName="app.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Phone" />
+    <Reference Include="System.Windows">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="mscorlib.Extensions" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="Coding4Fun.Phone.Controls">
+      <HintPath>..\..\extracted\Coding4Fun.Phone.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Phone.Controls.Toolkit">
+      <HintPath>..\..\extracted\Microsoft.Phone.Controls.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Xml.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework" />
+  </ItemGroup>
+</Project>
